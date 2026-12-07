@@ -65,3 +65,4 @@ De PC1 vers PC2, le chemin passe par R1 (`192.168.1.1`), puis R2 sur le WAN (`2.
 ## Preuves à joindre
 
 Ajoutez au dépôt des captures d’écran des baux DHCP, des pings et traceroutes, des connexions Telnet/SSH et des détails ICMP dans Packet Tracer.
+=======
